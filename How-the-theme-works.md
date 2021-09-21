@@ -33,6 +33,6 @@ We use the third section for the foreground.
 
 We use the fourth section to complement the foreground, for details in the text or titles.
 
-We use the fifth section to search box and very dark areas(#1e262f).
+We use the fifth section to search box and very dark areas(#1e262f)
 
 ### We don't always follow this pattern, the important thing is that the theme looks nice and is reminiscent of DarkBlue Ice. Use this as a base.
