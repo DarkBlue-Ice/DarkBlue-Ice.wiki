@@ -2,19 +2,19 @@
 
 The colors are structured in four sections. [1] We have greenish and bluish colors:
 
-![image1](https://cdn.discordapp.com/attachments/774302890142597160/889857893879402506/unknown.png)
+![image1](https://raw.githubusercontent.com/DarkBlue-Ice/DarkBlue-Ice/master/images/wiki/i1.png)
 
 [2] We have the bluest colors:
 
-![image2](https://cdn.discordapp.com/attachments/774302890142597160/889857092347912202/unknown.png)
+![image2](https://raw.githubusercontent.com/DarkBlue-Ice/DarkBlue-Ice/master/images/wiki/i2.png)
 
 [3] We have the blue-white colors:
 
-![image3](https://cdn.discordapp.com/attachments/774302890142597160/889857679831490560/unknown.png)
+![image3](https://raw.githubusercontent.com/DarkBlue-Ice/DarkBlue-Ice/master/images/wiki/i3.png)
 
 [4] And we have the gray colors:
 
-![image4](https://cdn.discordapp.com/attachments/774302890142597160/889858063916478524/unknown.png)
+![image4](https://raw.githubusercontent.com/DarkBlue-Ice/DarkBlue-Ice/master/images/wiki/i4.png)
 
 ### [5] Sometimes I use the #1e262f color for a very dark area of the theme
 
