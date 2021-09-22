@@ -27,12 +27,12 @@ We use the first section to create the base of the theme:
 
 <img src="https://raw.githubusercontent.com/DarkBlue-Ice/DarkBlue-Ice-for-customdiscord/master/images/example.png" width="600"/>
 
-We use the second section to apply more colors in side bars, and etc.
+* We use the second section to apply more colors in side bars, and etc.
 
-We use the third section for the foreground.
+* We use the third section for the foreground.
 
-We use the fourth section to complement the foreground, for details in the text or titles.
+* We use the fourth section to complement the foreground, for details in the text or titles.
 
-We use the fifth section to search box and very dark areas(#1e262f)
+* We use the fifth section to search box and very dark areas(#1e262f)
 
 ### We don't always follow this pattern, the important thing is that the theme looks nice and is reminiscent of DarkBlue Ice. Use this as a base.
