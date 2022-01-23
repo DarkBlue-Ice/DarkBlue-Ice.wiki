@@ -8,7 +8,7 @@ The colors are structured in four sections. [1] We have greenish and bluish colo
 
 ![image2](https://raw.githubusercontent.com/DarkBlue-Ice/DarkBlue-Ice/master/images/wiki/i2.png)
 
-[3] We have the blue-white colors:
+[3] We have the ice colors:
 
 ![image3](https://raw.githubusercontent.com/DarkBlue-Ice/DarkBlue-Ice/master/images/wiki/i3.png)
 
